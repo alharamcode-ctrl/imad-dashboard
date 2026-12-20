@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T21:50:00+00:00",
-  "updatedLabel": "19 دجنبر 2026 · 22:50",
-  "greeting": "ها الأرقام ديال 19 دجنبر",
+  "updatedAt": "2026-12-20T14:57:09+00:00",
+  "updatedLabel": "20 دجنبر 2026 · 14:57",
+  "greeting": "ها الأرقام ديال 20 دجنبر",
   "projects": [
     {
       "id": "eve-hub",
@@ -10,11 +10,15 @@
       "emoji": "📌",
       "accent": "#e60023",
       "metrics": [
-        { "label": "مشاهدات شهرية · Pinterest", "value": "29.6k" },
-        { "label": "متابعين · Pinterest", "value": "94" },
-        { "label": "pins اليوم · Pinterest", "value": "11" }
+        {
+          "label": "مشاهدات شهرية · Pinterest",
+          "value": "34.8k"
+        },
+        {
+          "label": "متابعين · Pinterest",
+          "value": "94"
+        }
       ],
-      "note": "354 pins فالحساب",
       "url": "https://www.pinterest.com/theevehub10/"
     },
     {
@@ -24,11 +28,15 @@
       "emoji": "💍",
       "accent": "#c9a227",
       "metrics": [
-        { "label": "مشاهدات شهرية · Pinterest", "value": "87.9k" },
-        { "label": "متابعين · Pinterest", "value": "1" },
-        { "label": "آخر pin · Pinterest", "value": "#291" }
+        {
+          "label": "مشاهدات شهرية · Pinterest",
+          "value": "87.9k"
+        },
+        {
+          "label": "متابعين · Pinterest",
+          "value": "1"
+        }
       ],
-      "note": "كانت 74.1k اليوم",
       "url": "https://www.pinterest.com/smallweddingnotes/"
     },
     {
@@ -38,7 +46,10 @@
       "emoji": "🎙️",
       "accent": "#ff5a5a",
       "metrics": [
-        { "label": "مشتركين · YouTube", "value": "102" }
+        {
+          "label": "مشتركين · YouTube",
+          "value": "102"
+        }
       ],
       "url": "https://www.youtube.com/@HamsAlNafs"
     },
@@ -49,7 +60,10 @@
       "emoji": "🌙",
       "accent": "#7c9cf5",
       "metrics": [
-        { "label": "مشتركين · YouTube", "value": "5" }
+        {
+          "label": "مشتركين · YouTube",
+          "value": "9"
+        }
       ],
       "url": "https://www.youtube.com/shorts/-M0waa4XaCo"
     },
@@ -60,7 +74,10 @@
       "emoji": "⚡",
       "accent": "#35d0a5",
       "metrics": [
-        { "label": "مقالات منشورة · Blogger", "value": "100" }
+        {
+          "label": "مقالات منشورة · Blogger",
+          "value": "100"
+        }
       ],
       "url": "https://nabdaltaqniya.blogspot.com/"
     },
@@ -71,8 +88,14 @@
       "emoji": "📚",
       "accent": "#f5a623",
       "metrics": [
-        { "label": "كتب منشورة · Amazon", "value": "2" },
-        { "label": "أحدث كتاب · Amazon", "value": "Sudoku Calm" }
+        {
+          "label": "كتب منشورة · Amazon",
+          "value": "2"
+        },
+        {
+          "label": "أحدث كتاب · Amazon",
+          "value": "Sudoku Calm"
+        }
       ],
       "note": "دار النشر: Quiet Pages Press",
       "url": "https://kdp.amazon.com/bookshelf"
@@ -86,8 +109,20 @@
     }
   ],
   "links": [
-    { "label": "Pinterest", "url": "https://www.pinterest.com/smallweddingnotes/", "emoji": "📌" },
-    { "label": "YouTube Studio", "url": "https://studio.youtube.com/", "emoji": "▶️" },
-    { "label": "Google Drive", "url": "https://drive.google.com/drive/my-drive", "emoji": "📁" }
+    {
+      "label": "Pinterest",
+      "url": "https://www.pinterest.com/smallweddingnotes/",
+      "emoji": "📌"
+    },
+    {
+      "label": "YouTube Studio",
+      "url": "https://studio.youtube.com/",
+      "emoji": "▶️"
+    },
+    {
+      "label": "Google Drive",
+      "url": "https://drive.google.com/drive/my-drive",
+      "emoji": "📁"
+    }
   ]
 }
