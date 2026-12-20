@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-19T21:50:00+00:00",
+  "updatedLabel": "19 دجنبر 2026 · 22:50",
+  "greeting": "ها الأرقام ديال 19 دجنبر",
+  "projects": [
+    {
+      "id": "eve-hub",
+      "name": "The Eve Hub",
+      "platform": "Pinterest",
+      "emoji": "📌",
+      "accent": "#e60023",
+      "metrics": [
+        { "label": "مشاهدات شهرية · Pinterest", "value": "29.6k" },
+        { "label": "متابعين · Pinterest", "value": "94" },
+        { "label": "pins اليوم · Pinterest", "value": "11" }
+      ],
+      "note": "354 pins فالحساب",
+      "url": "https://www.pinterest.com/theevehub10/"
+    },
+    {
+      "id": "small-wedding",
+      "name": "Small Wedding Notes",
+      "platform": "Pinterest",
+      "emoji": "💍",
+      "accent": "#c9a227",
+      "metrics": [
+        { "label": "مشاهدات شهرية · Pinterest", "value": "87.9k" },
+        { "label": "متابعين · Pinterest", "value": "1" },
+        { "label": "آخر pin · Pinterest", "value": "#291" }
+      ],
+      "note": "كانت 74.1k اليوم",
+      "url": "https://www.pinterest.com/smallweddingnotes/"
+    },
+    {
+      "id": "hams",
+      "name": "همس النفس",
+      "platform": "YouTube",
+      "emoji": "🎙️",
+      "accent": "#ff5a5a",
+      "metrics": [
+        { "label": "مشتركين · YouTube", "value": "102" }
+      ],
+      "url": "https://www.youtube.com/@HamsAlNafs"
+    },
+    {
+      "id": "soul-whispers",
+      "name": "Soul Whispers",
+      "platform": "YouTube EN",
+      "emoji": "🌙",
+      "accent": "#7c9cf5",
+      "metrics": [
+        { "label": "مشتركين · YouTube", "value": "5" }
+      ],
+      "url": "https://www.youtube.com/shorts/-M0waa4XaCo"
+    },
+    {
+      "id": "nabd",
+      "name": "نبض التقنية",
+      "platform": "Blogger",
+      "emoji": "⚡",
+      "accent": "#35d0a5",
+      "metrics": [
+        { "label": "مقالات منشورة · Blogger", "value": "100" }
+      ],
+      "url": "https://nabdaltaqniya.blogspot.com/"
+    },
+    {
+      "id": "kdp",
+      "name": "Amazon KDP",
+      "platform": "KDP",
+      "emoji": "📚",
+      "accent": "#f5a623",
+      "metrics": [
+        { "label": "كتب منشورة · Amazon", "value": "2" },
+        { "label": "أحدث كتاب · Amazon", "value": "Sudoku Calm" }
+      ],
+      "note": "دار النشر: Quiet Pages Press",
+      "url": "https://kdp.amazon.com/bookshelf"
+    }
+  ],
+  "waiting": [
+    {
+      "title": "ثبّت التطبيق فالتليفون وفالحاسوب",
+      "detail": "Android من Chrome، وWindows من Edge.",
+      "tag": "دقيقة"
+    }
+  ],
+  "links": [
+    { "label": "Pinterest", "url": "https://www.pinterest.com/smallweddingnotes/", "emoji": "📌" },
+    { "label": "YouTube Studio", "url": "https://studio.youtube.com/", "emoji": "▶️" },
+    { "label": "Google Drive", "url": "https://drive.google.com/drive/my-drive", "emoji": "📁" }
+  ]
+}
