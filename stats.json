@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T21:56:20+00:00",
-  "updatedLabel": "23 دجنبر 2026 · 21:56",
-  "greeting": "ها الأرقام ديال 23 دجنبر",
+  "updatedAt": "2026-12-24T21:55:13+00:00",
+  "updatedLabel": "24 دجنبر 2026 · 21:55",
+  "greeting": "ها الأرقام ديال 24 دجنبر",
   "projects": [
     {
       "id": "eve-hub",
@@ -12,7 +12,7 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "78.8k"
+          "value": "117k"
         },
         {
           "label": "متابعين · Pinterest",
@@ -30,11 +30,11 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "139k"
+          "value": "154.6k"
         },
         {
           "label": "متابعين · Pinterest",
-          "value": "1"
+          "value": "2"
         }
       ],
       "url": "https://www.pinterest.com/smallweddingnotes/"
