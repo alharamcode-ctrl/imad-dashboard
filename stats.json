@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T21:54:04+00:00",
-  "updatedLabel": "26 دجنبر 2026 · 21:54",
-  "greeting": "ها الأرقام ديال 26 دجنبر",
+  "updatedAt": "2026-12-27T21:54:00+00:00",
+  "updatedLabel": "27 دجنبر 2026 · 21:54",
+  "greeting": "ها الأرقام ديال 27 دجنبر",
   "projects": [
     {
       "id": "eve-hub",
@@ -12,11 +12,11 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "182.2k"
+          "value": "203.4k"
         },
         {
           "label": "متابعين · Pinterest",
-          "value": "97"
+          "value": "98"
         }
       ],
       "url": "https://www.pinterest.com/theevehub10/"
@@ -30,11 +30,11 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "178k"
+          "value": "188.5k"
         },
         {
           "label": "متابعين · Pinterest",
-          "value": "2"
+          "value": "3"
         }
       ],
       "url": "https://www.pinterest.com/smallweddingnotes/"
@@ -48,7 +48,7 @@
       "metrics": [
         {
           "label": "مشتركين · YouTube",
-          "value": "102"
+          "value": "103"
         }
       ],
       "url": "https://www.youtube.com/@HamsAlNafs"
