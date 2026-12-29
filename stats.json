@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28T21:47:02+00:00",
-  "updatedLabel": "28 دجنبر 2026 · 21:47",
-  "greeting": "ها الأرقام ديال 28 دجنبر",
+  "updatedAt": "2026-12-29T21:53:06+00:00",
+  "updatedLabel": "29 دجنبر 2026 · 21:53",
+  "greeting": "ها الأرقام ديال 29 دجنبر",
   "projects": [
     {
       "id": "eve-hub",
@@ -12,7 +12,7 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "217.1k"
+          "value": "241k"
         },
         {
           "label": "متابعين · Pinterest",
@@ -30,7 +30,7 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "202.9k"
+          "value": "219.9k"
         },
         {
           "label": "متابعين · Pinterest",
@@ -62,7 +62,7 @@
       "metrics": [
         {
           "label": "مشتركين · YouTube",
-          "value": "12"
+          "value": "13"
         }
       ],
       "url": "https://www.youtube.com/shorts/-M0waa4XaCo"
