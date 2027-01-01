@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T21:54:05+00:00",
-  "updatedLabel": "31 دجنبر 2026 · 21:54",
-  "greeting": "ها الأرقام ديال 31 دجنبر",
+  "updatedAt": "2027-01-01T21:50:55+00:00",
+  "updatedLabel": "1 يناير 2027 · 21:50",
+  "greeting": "ها الأرقام ديال 1 يناير",
   "projects": [
     {
       "id": "eve-hub",
@@ -12,7 +12,7 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "310k"
+          "value": "354.1k"
         },
         {
           "label": "متابعين · Pinterest",
@@ -30,7 +30,7 @@
       "metrics": [
         {
           "label": "مشاهدات شهرية · Pinterest",
-          "value": "264.2k"
+          "value": "285.4k"
         },
         {
           "label": "متابعين · Pinterest",
@@ -48,7 +48,7 @@
       "metrics": [
         {
           "label": "مشتركين · YouTube",
-          "value": "103"
+          "value": "105"
         }
       ],
       "url": "https://www.youtube.com/@HamsAlNafs"
